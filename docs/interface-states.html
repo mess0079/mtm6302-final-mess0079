@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interface States | MK’s Care</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main class="content-section">
+    <a href="../index.html">Back to the prototype</a>
+    <h1>MK’s Care interface states</h1>
+    <p>Open each example to see the message a visitor would receive.</p>
+
+    <details>
+      <summary>Shop — no results</summary>
+      <p class="state-message">No products found. Try another search.</p>
+    </details>
+
+    <details>
+      <summary>Product details — product not found</summary>
+      <p class="state-message state-error">Product not found.</p>
+      <a href="../index.html#shop">Back to Shop</a>
+    </details>
+
+    <details>
+      <summary>Shopping Bag — item added</summary>
+      <p class="state-message state-success">Rosemary Hair Oil was added to your bag.</p>
+    </details>
+
+    <details>
+      <summary>Shopping Bag — invalid quantity</summary>
+      <div class="shop-filters">
+        <div>
+          <label for="example-quantity">Quantity for Rosemary Hair Oil</label>
+          <input id="example-quantity" type="number" min="1" step="1"
+                 value="0" aria-invalid="true" aria-describedby="quantity-error">
+        </div>
+      </div>
+      <p id="quantity-error" class="state-message state-error">
+        Enter a whole number of 1 or more.
+      </p>
+      <p>Bag total: $36.00</p>
+    </details>
+
+    <details>
+      <summary>Shopping Bag — empty</summary>
+      <p class="state-message">Your shopping bag is empty.</p>
+      <a href="../index.html#shop">Continue Shopping</a>
+    </details>
+
+    <details>
+      <summary>Wishlist — item saved</summary>
+      <p class="state-message state-success">Rosemary Hair Oil was saved to your wishlist.</p>
+    </details>
+
+    <details>
+      <summary>Wishlist — empty</summary>
+      <p class="state-message">You haven’t saved any favourites yet.</p>
+      <a href="../index.html#shop">Browse Products</a>
+    </details>
+  </main>
+  <script src="../script.js"></script>
+</body>
+</html>

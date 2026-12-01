@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MK’s Care</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+  <a class="brand" href="#home">MK’s Care</a>
+
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#featured">Featured Products</a>
+    <a href="#about">About Us</a>
+    <a href="#bag">Bag (2)</a>
+    <a href="#wishlist">Wishlist (1)</a>
+  </nav>
+</header>
+
+<main id="home">
+  <section class="hero" aria-labelledby="hero-title">
+    <h1 id="hero-title">Hair care for your everyday routine</h1>
+    <p>Explore hair oils, scalp oils, treatments, and serums from MK’s Care.</p>
+    <a class="button" href="#shop">Explore Shop</a>
+    <img class="hero-photo" src="assets/hero.png"
+     alt="Amber hair-care bottles and jar beside rosemary and coconut">
+  </section>
+
+  <section id="featured" class="content-section">
+    <h2>Featured products</h2>
+    <div class="product-grid">
+      <article class="product-card">
+        <img class="product-photo"
+     src="assets/rosemary-hair-oil.png"
+     alt="Amber dropper bottle of rosemary hair oil beside rosemary sprigs">
+        <h3>Rosemary Hair Oil</h3>
+        <p>Hair Oils</p>
+      </article>
+      <article class="product-card">
+        <img class="product-photo" src="assets/castor-coconut-scalp-oil.png" alt="Amber pump bottle beside a coconut half">
+        <h3>Castor &amp; Coconut Scalp Oil</h3>
+        <p>Scalp Oils</p>
+      </article>
+      <article class="product-card">
+        <img class="product-photo" src="assets/nourishing-hair-mask.png" alt="Amber glass jar of Nourishing Hair Mask">
+        <h3>Nourishing Hair Mask</h3>
+        <p>Hair Treatments</p>
+      </article>
+      <article class="product-card">
+        <img class="product-photo" src="assets/argan-hair-serum.png" alt="Amber dropper bottle beside argan nuts">
+        <h3>Argan Hair Serum</h3>
+        <p>Hair Serums</p>
+      </article>
+    </div>
+  </section>
+<section id="shop" class="content-section" aria-labelledby="shop-title">
+  <h2 id="shop-title">Shop</h2>
+
+  <form class="shop-filters" role="search" aria-label="Search products">
+    <div>
+      <label for="product-search">Search by product name</label>
+      <input type="search" id="product-search" name="search">
+    </div>
+
+    <div>
+      <label for="product-category">Category</label>
+      <select id="product-category" name="category">
+        <option value="">All categories</option>
+        <option value="hair-oils">Hair Oils</option>
+        <option value="scalp-oils">Scalp Oils</option>
+        <option value="hair-treatments">Hair Treatments</option>
+        <option value="hair-serums">Hair Serums</option>
+      </select>
+    </div>
+
+    <button type="reset">Clear Filters</button>
+  </form>
+
+  <p id="result-count" role="status">4 products found</p>
+
+  <div id="shop-results" class="product-grid">
+    <article class="product-card">
+         <img class="product-photo" src="assets/rosemary-hair-oil.png"
+       alt="Amber dropper bottle beside rosemary sprigs">
+      <h3>Rosemary Hair Oil</h3>
+      <p>Hair Oils · $18.00</p>
+      <a href="#rosemary-details">View details</a>
+    </article>
+    <article class="product-card">
+        <img class="product-photo" src="assets/castor-coconut-scalp-oil.png"
+       alt="Amber pump bottle beside a coconut half">
+      <h3>Castor &amp; Coconut Scalp Oil</h3>
+      <p>Scalp Oils · $20.00</p>
+        <a href="#castor-details">View details</a>
+    </article>
+    <article class="product-card">
+        <img class="product-photo" src="assets/nourishing-hair-mask.png"
+       alt="Amber glass jar of Nourishing Hair Mask">
+      <h3>Nourishing Hair Mask</h3>
+      <p>Hair Treatments · $22.00</p>
+      <a href="#mask-details">View details</a>
+    </article>
+    <article class="product-card">
+ <img class="product-photo" src="assets/argan-hair-serum.png"
+       alt="Amber dropper bottle beside argan nuts">
+      <h3>Argan Hair Serum</h3>
+      <p>Hair Serums · $16.00</p>
+        <a href="#argan-details">View details</a>
+    </article>
+  </div>
+</section>
+<section id="rosemary-details" class="content-section" aria-labelledby="rosemary-title">
+  <a href="#shop">Back to Shop</a>
+  <h2 id="rosemary-title">Rosemary Hair Oil</h2>
+  <img class="detail-photo" src="assets/rosemary-hair-oil.png"
+     alt="Amber dropper bottle beside rosemary sprigs">
+  <p>Hair Oils · 100 mL · $18.00</p>
+  <p>A lightweight botanical oil for a simple hair-care routine.</p>
+
+  <h3>Ingredients</h3>
+  <p>Sample ingredients: jojoba oil and rosemary extract.</p>
+
+  <h3>How to use</h3>
+  <p>Apply a small amount to the ends of your hair.</p>
+
+  <button type="button" class="button">Add to Bag</button>
+  <button type="button" class="button">Save to Wishlist</button>
+</section>
+<section id="castor-details" class="content-section" aria-labelledby="castor-title">
+  <a href="#shop">Back to Shop</a>
+  <h2 id="castor-title">Castor &amp; Coconut Scalp Oil</h2>
+  <img class="detail-photo" src="assets/castor-coconut-scalp-oil.png" alt="Amber pump bottle beside a coconut half">
+  <p>Scalp Oils · 100 mL · $20.00</p>
+  <p>An oil blend for your scalp-care routine.</p>
+  <h3>Sample ingredients</h3>
+  <p>Castor oil and coconut oil.</p>
+  <h3>Sample directions</h3>
+  <p>Massage a small amount into the scalp before washing.</p>
+  <button type="button" class="button">Add to Bag</button>
+  <button type="button" class="button">Save to Wishlist</button>
+</section>
+
+<section id="mask-details" class="content-section" aria-labelledby="mask-title">
+  <a href="#shop">Back to Shop</a>
+  <h2 id="mask-title">Nourishing Hair Mask</h2>
+  <img class="detail-photo" src="assets/nourishing-hair-mask.png" alt="Amber jar of Nourishing Hair Mask">
+  <p>Hair Treatments · 200 mL · $22.00</p>
+  <p>A rich rinse-out mask for the lengths and ends of your hair.</p>
+  <h3>Sample ingredients</h3>
+  <p>Shea butter and avocado oil.</p>
+  <h3>Sample directions</h3>
+  <p>Apply to damp hair from mid-lengths to ends, then rinse.</p>
+  <button type="button" class="button">Add to Bag</button>
+  <button type="button" class="button">Save to Wishlist</button>
+</section>
+
+<section id="argan-details" class="content-section" aria-labelledby="argan-title">
+  <a href="#shop">Back to Shop</a>
+  <h2 id="argan-title">Argan Hair Serum</h2>
+  <img class="detail-photo" src="assets/argan-hair-serum.png"
+     alt="Amber dropper bottle beside argan nuts">
+  <p>Hair Serums · 50 mL · $16.00</p>
+  <p>A lightweight finishing serum for the ends of your hair.</p>
+  <h3>Sample ingredients</h3>
+  <p>Argan oil and jojoba oil.</p>
+  <h3>Sample directions</h3>
+  <p>Work a small amount through the ends of damp or dry hair.</p>
+  <button type="button" class="button">Add to Bag</button>
+  <button type="button" class="button">Save to Wishlist</button>
+</section>
+<section id="bag" class="content-section" aria-labelledby="bag-title">
+  <h2 id="bag-title">Shopping Bag</h2>
+
+  <article class="product-card" data-product-id="rosemary-hair-oil">
+    <h3>Rosemary Hair Oil</h3>
+    <p>$18.00 each</p>
+
+    <form class="shop-filters">
+      <div>
+        <label for="rosemary-quantity">Quantity for Rosemary Hair Oil</label>
+        <input id="rosemary-quantity" name="quantity"
+               type="number" min="1" step="1" value="2" required>
+      </div>
+      <button type="button">Update</button>
+      <button type="button">Remove</button>
+    </form>
+
+    <p>Subtotal: $36.00</p>
+  </article>
+
+  <p><strong>Bag total: $36.00</strong></p>
+  <button type="button" class="button">Clear Bag</button>
+  <a href="#shop">Continue Shopping</a>
+</section>
+
+<section id="wishlist" class="content-section" aria-labelledby="wishlist-title">
+  <h2 id="wishlist-title">Wishlist</h2>
+
+  <article class="product-card" data-product-id="rosemary-hair-oil">
+    <h3>Rosemary Hair Oil</h3>
+    <p>Hair Oils · $18.00</p>
+    <a href="#rosemary-details">View details</a>
+    <button type="button" class="button">Add to Bag</button>
+    <button type="button">Remove</button>
+  </article>
+</section>
+  <section id="about" class="content-section">
+
+    <h2>About MK’s Care</h2>
+    <p>MK’s Care brings together botanical oils and treatments for simple hair and scalp care routines.</p>
+  </section>
+</main>
+  <script src="script.js"></script>
+</body>
+</html>
