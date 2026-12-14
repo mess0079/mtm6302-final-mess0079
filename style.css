@@ -176,3 +176,88 @@ summary {
   max-width: 28rem;
   margin-bottom: 1rem;
 }
+
+/* Final Project - Interactive features */
+
+[hidden] {
+  display: none !important;
+}
+
+.feedback-message:not(:empty) {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background-color: #4e6040;
+  color: white;
+  padding: 16px 24px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  max-width: 320px;
+  pointer-events: none;
+}
+
+.feedback-message:empty {
+  display: none;
+}
+
+.error-message {
+  color: #a32121;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.error-message:empty {
+  display: none;
+}
+
+input[aria-invalid="true"] {
+  border: 2px solid #a32121;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #86532d;
+  outline-offset: 4px;
+}
+
+#bag .product-card,
+#wishlist .product-card {
+  margin-bottom: 24px;
+}
+
+#bag button,
+#wishlist button {
+  margin: 8px 4px;
+}
+
+#wishlist .product-photo {
+  max-width: 200px;
+  height: auto;
+}
+
+#bag input[type="number"] {
+  max-width: 110px;
+  padding: 10px;
+}
+
+@media (max-width: 600px) {
+  .feedback-message:not(:empty) {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    max-width: none;
+  }
+
+  #bag .shop-filters {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
