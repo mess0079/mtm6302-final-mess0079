@@ -11,3 +11,6 @@ I will use the confirmed search and filters, feature all four products, and keep
 ## My Movie Watchlist — My role as client
 
 On November 24, 2026, at 3:12 p.m., I replied to Kouseila’s questions. I clarified that if the optional counter is included, it should show the total number of movies, the number watched, and the number left to watch. I also confirmed a maximum of 150 characters per title.
+
+## Milestone 3 — MK’s Care client update
+On December 1, 2026, I emailed Maha the live MK’s Care prototype and asked for feedback on the layout, product photos, and navigation. Feedback is pending.
